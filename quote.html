@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Quote - Empowering the Nation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="qoute.html">
+                        <img src="_images/Logo.png" alt="Logo" width="200" height="200">
+                    </a>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact_us.html">Contact Us</a></li>
+                        <li><a href="quote.html" class="active">Get Quote</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </nav>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search...">
+                    <button>🔍</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="quote">
+        <div class="container">
+            <h2>Get a Quote</h2>
+            <p class="quote-intro">
+                Select the courses you're interested in and get an instant quote. We offer discounts for multiple course enrollments!
+            </p>
+            
+            <div class="quote-form">
+                <div class="form-section">
+                    <h3>Personal Information</h3>
+                    <div class="form-group">
+                        <label for="quote-name">Full Name</label>
+                        <input type="text" id="quote-name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="quote-email">Email Address</label>
+                        <input type="email" id="quote-email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="quote-phone">Phone Number</label>
+                        <input type="tel" id="quote-phone" placeholder="Your Phone Number" required>
+                    </div>
+                </div>
+                
+                <div class="course-selection">
+                    <h3>Select Courses</h3>
+                    <p>Select the courses you're interested in. Discounts apply for multiple courses:</p>
+                    
+                    <div class="discount-info">
+                        <div class="discount-tier">
+                            <span class="tier-badge">1 Course</span>
+                            <span>No discount</span>
+                        </div>
+                        <div class="discount-tier">
+                            <span class="tier-badge">2 Courses</span>
+                            <span>5% discount</span>
+                        </div>
+                        <div class="discount-tier">
+                            <span class="tier-badge">3 Courses</span>
+                            <span>10% discount</span>
+                        </div>
+                        <div class="discount-tier">
+                            <span class="tier-badge">4+ Courses</span>
+                            <span>15% discount</span>
+                        </div>
+                    </div>
+                    
+                    <!-- 6-Month Courses -->
+                    <div class="course-category">
+                        <h4>6-Month Courses (R1500 each)</h4>
+                        <div class="course-option">
+                            <input type="checkbox" class="course-checkbox" id="first-aid" data-price="1500" data-name="First Aid">
+                            <label for="first-aid">
+                                <span class="course-name">First Aid</span>
+                                <span class="course-duration">6 Months</span>
+                                <span class="course-price">R1500</span>
+                            </label>
+                        </div>
+                        <div class="course-option">
+                            <input type="checkbox" class="course-checkbox" id="sewing" data-price="1500" data-name="Sewing">
+                            <label for="sewing">
+                                <span class="course-name">Sewing</span>
+                                <span class="course-duration">6 Months</span>
+                                <span class="course-price">R1500</span>
+                            </label>
+                        </div>
+                        <div class="course-option">
+                            <input type="checkbox" class="course-checkbox" id="landscaping" data-price="1500" data-name="Landscaping">
+                            <label for="landscaping">
+                                <span class="course-name">Landscaping</span>
+                                <span class="course-duration">6 Months</span>
+                                <span class="course-price">R1500</span>
+                            </label>
+                        </div>
+                        <div class="course-option">
+                            <input type="checkbox" class="course-checkbox" id="life-skills" data-price="1500" data-name="Life Skills">
+                            <label for="life-skills">
+                                <span class="course-name">Life Skills</span>
+                                <span class="course-duration">6 Months</span>
+                                <span class="course-price">R1500</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- 6-Week Courses -->
+                    <div class="course-category">
+                        <h4>6-Week Courses (R750 each)</h4>
+                        <div class="course-option">
+                            <input type="checkbox" class="course-checkbox" id="child-minding" data-price="750" data-name="Child Minding">
+                            <label for="child-minding">
+                                <span class="course-name">Child Minding</span>
+                                <span class="course-duration">6 Weeks</span>
+                                <span class="course-price">R750</span>
+                            </label>
+                        </div>
+                        <div class="course-option">
+                            <input type="checkbox" class="course-checkbox" id="cooking" data-price="750" data-name="Cooking">
+                            <label for="cooking">
+                                <span class="course-name">Cooking</span>
+                                <span class="course-duration">6 Weeks</span>
+                                <span class="course-price">R750</span>
+                            </label>
+                        </div>
+                        <div class="course-option">
+                            <input type="checkbox" class="course-checkbox" id="garden-maintenance" data-price="750" data-name="Garden Maintenance">
+                            <label for="garden-maintenance">
+                                <span class="course-name">Garden Maintenance</span>
+                                <span class="course-duration">6 Weeks</span>
+                                <span class="course-price">R750</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="quote-summary">
+                    <h3>Quote Summary</h3>
+                    <div class="summary-item">
+                        <span class="summary-label">Selected Courses:</span>
+                        <span class="summary-value" id="selected-courses">None</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Number of Courses:</span>
+                        <span class="summary-value" id="course-count">0</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Subtotal:</span>
+                        <span class="summary-value">R<span id="subtotal">0</span></span>
+                    </div>
+                    <div class="summary-item discount">
+                        <span class="summary-label">Discount:</span>
+                        <span class="summary-value" id="discount">0%</span>
+                    </div>
+                    <div class="summary-item total">
+                        <span class="summary-label">Total Amount:</span>
+                        <span class="summary-value">R<span id="total">0</span></span>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Request Quote</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Empowering the Nation</h3>
+                    <p>Educate, Elevate, Empower - Building a stronger nation through practical skills development.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact_us.html">Contact Us</a></li>
+                        <li><a href="quote.html">Get Quote</a></li>
+                        <li><a href="signIn.html">Sign In</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>Email: info@empoweringthenation.org.za</li>
+                        <li>Phone: +27 12 345 6789</li>
+                        <li>Address: 123 Empowerment Street, Pretoria, South Africa</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2022 Empowering the Nation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Quote Calculation Script
+        document.addEventListener('DOMContentLoaded', function() {
+            const checkboxes = document.querySelectorAll('.course-checkbox');
+            const selectedCoursesElement = document.getElementById('selected-courses');
+            const courseCountElement = document.getElementById('course-count');
+            const subtotalElement = document.getElementById('subtotal');
+            const discountElement = document.getElementById('discount');
+            const totalElement = document.getElementById('total');
+            
+            checkboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    const courseOption = this.closest('.course-option');
+                    if (this.checked) {
+                        courseOption.classList.add('checked');
+                    } else {
+                        courseOption.classList.remove('checked');
+                    }
+                    updateQuote();
+                });
+            });
+            
+            function updateQuote() {
+                let selectedCourses = [];
+                let subtotal = 0;
+                
+                checkboxes.forEach(checkbox => {
+                    if (checkbox.checked) {
+                        const courseName = checkbox.getAttribute('data-name');
+                        const coursePrice = parseInt(checkbox.getAttribute('data-price'));
+                        selectedCourses.push(courseName);
+                        subtotal += coursePrice;
+                    }
+                });
+                
+                // Calculate discount
+                let discountRate = 0;
+                const courseCount = selectedCourses.length;
+                
+                if (courseCount === 2) {
+                    discountRate = 0.05; // 5%
+                } else if (courseCount === 3) {
+                    discountRate = 0.10; // 10%
+                } else if (courseCount >= 4) {
+                    discountRate = 0.15; // 15%
+                }
+                
+                const discountAmount = subtotal * discountRate;
+                const total = subtotal - discountAmount;
+                
+                // Update display
+                selectedCoursesElement.textContent = selectedCourses.length > 0 ? selectedCourses.join(', ') : 'None';
+                courseCountElement.textContent = courseCount;
+                subtotalElement.textContent = subtotal.toFixed(2);
+                discountElement.textContent = (discountRate * 100) + '%';
+                totalElement.textContent = total.toFixed(2);
+                
+                // Update discount element color based on discount
+                if (discountRate > 0) {
+                    discountElement.style.color = 'var(--green)';
+                    discountElement.style.fontWeight = '600';
+                } else {
+                    discountElement.style.color = '';
+                    discountElement.style.fontWeight = '';
+                }
+            }
+            
+            // Form submission
+            document.querySelector('.quote-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                const selectedCount = document.querySelectorAll('.course-checkbox:checked').length;
+                
+                if (selectedCount === 0) {
+                    alert('Please select at least one course to get a quote.');
+                    return;
+                }
+                
+                // Show success message (in a real app, this would submit to a server)
+                const btn = this.querySelector('.btn');
+                const originalText = btn.textContent;
+                btn.textContent = 'Processing...';
+                btn.disabled = true;
+                
+                setTimeout(() => {
+                    btn.textContent = 'Quote Requested Successfully!';
+                    btn.style.background = 'var(--green)';
+                    
+                    setTimeout(() => {
+                        btn.textContent = originalText;
+                        btn.disabled = false;
+                        btn.style.background = '';
+                    }, 3000);
+                }, 1500);
+            });
+        });
+    </script>
+</body>
+</html>
